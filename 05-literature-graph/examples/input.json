@@ -1,0 +1,77 @@
+{
+  "sources": [
+    {
+      "id": "s1",
+      "work": "Synthetic paper",
+      "locator": "p. 3",
+      "text": "System A used dataset B."
+    }
+  ],
+  "entities": [
+    {
+      "id": "a",
+      "type": "system",
+      "label": "System A",
+      "aliases": [
+        "SA"
+      ],
+      "evidence": [
+        {
+          "source": "s1",
+          "quote": "System A used dataset B."
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "type": "dataset",
+      "label": "Dataset B",
+      "aliases": [
+        "DB"
+      ],
+      "evidence": [
+        {
+          "source": "s1",
+          "quote": "System A used dataset B."
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "e1",
+      "subject": "SA",
+      "object": "b",
+      "predicate": "uses",
+      "scope": "experiment",
+      "status": "supported",
+      "polarity": "affirmed",
+      "evidence": [
+        {
+          "source": "s1",
+          "quote": "System A used dataset B."
+        }
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "id": "q1",
+      "node": "a",
+      "direction": "out",
+      "predicate": "uses"
+    },
+    {
+      "id": "q2",
+      "node": "b",
+      "direction": "out",
+      "predicate": "uses"
+    },
+    {
+      "id": "q3",
+      "node": "b",
+      "direction": "in",
+      "predicate": "uses"
+    }
+  ]
+}

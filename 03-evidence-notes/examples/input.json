@@ -1,0 +1,30 @@
+{
+  "sources": [
+    {
+      "id": "s1",
+      "work": "Synthetic Latency Study",
+      "section": "Results",
+      "locator": "p. 2",
+      "text": "At 20 C, latency was 12 ms."
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "kind": "result",
+      "statement": "该批次延迟 12 ms",
+      "scope": "20 C",
+      "status": "reported",
+      "reported_tokens": [
+        "12",
+        "ms"
+      ],
+      "evidence": [
+        {
+          "source": "s1",
+          "quote": "latency was 12 ms."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "sources": [
+    {
+      "id": "s",
+      "work": "Synthetic latency study",
+      "locator": "p.2",
+      "text": "Under load A, mode B reduced latency by 2 ms."
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Mode B reduced latency by 2 ms",
+      "scope": "load A",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "s",
+          "quote": "Under load A, mode B reduced latency by 2 ms."
+        }
+      ]
+    }
+  ]
+}
